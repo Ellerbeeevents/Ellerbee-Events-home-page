@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tent Layout Configurator</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/konva/8.3.7/konva.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.umd.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        #canvasContainer {
+            position: relative;
+            width: 100%;
+            height: 600px;
+            background-color: #ffffff;
+            border: 1px solid #ccc;
+        }
+        button {
+            margin: 10px;
+            padding: 8px 12px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="addShape('tent')">Add Tent</button>
+    <button onclick="addShape('table')">Add Table</button>
+    <button onclick="addShape('roundTable')">Add Round Table</button>
+    <button onclick="deleteSelected()">Delete Selected</button>
+    <button onclick="exportToPDF()">Save as PDF</button>
+    <div id="canvasContainer"></div>
+    <script>
+        const stage = new Konva.Stage({
+            container: 'canvasContainer',
+            width: window.innerWidth - 20,
+            height: 600
+        });
+        const layer = new Konva.Layer();
+        stage.add(layer);
+
+        let selectedShape = null;
+
+        function addShape(type) {
+            let shape;
+            if (type === 'roundTable') {
+                shape = new Konva.Circle({
+                    x: 100,
+                    y: 100,
+                    radius: 40,
+                    stroke: 'black',
+                    strokeWidth: 2,
+                    fill: 'white',
+                    draggable: true,
+                });
+            } else {
+                shape = new Konva.Rect({
+                    x: 50,
+                    y: 50,
+                    width: type === 'table' ? 120 : 200,
+                    height: type === 'table' ? 60 : 100,
+                    stroke: 'black',
+                    strokeWidth: 2,
+                    fill: 'white',
+                    draggable: true,
+                });
+            }
+            shape.on('click', () => {
+                selectedShape = shape;
+            });
+            layer.add(shape);
+            layer.draw();
+        }
+
+        function deleteSelected() {
+            if (selectedShape) {
+                selectedShape.destroy();
+                layer.draw();
+                selectedShape = null;
+            }
+        }
+
+        function exportToPDF() {
+            const { jsPDF } = window.jspdf;
+            const pdf = new jsPDF();
+            const dataURL = stage.toDataURL({ pixelRatio: 2, mimeType: 'image/jpeg', quality: 1, backgroundColor: 'white' });
+            pdf.addImage(dataURL, 'JPEG', 10, 10, 190, 100);
+            pdf.save("tent-layout.pdf");
+        }
+
+        function addRuler() {
+            for (let i = 5; i <= 30; i += 5) {
+                const line = new Konva.Line({
+                    points: [i * 20, 10, i * 20, 30],
+                    stroke: 'black',
+                    strokeWidth: 2,
+                });
+                const text = new Konva.Text({
+                    x: i * 20 - 10,
+                    y: 35,
+                    text: `${i} ft`,
+                    fontSize: 12,
+                    fill: 'black',
+                });
+                layer.add(line);
+                layer.add(text);
+            }
+            layer.draw();
+        }
+
+        addRuler();
+    </script>
+</body>
+</html>
