@@ -7,7 +7,17 @@
    "permanent": true
   },
   {
+   "source": "/elements/",
+   "destination": "/gallery/",
+   "permanent": true
+  },
+  {
    "source": "/arches",
+   "destination": "/dance-floors/",
+   "permanent": true
+  },
+  {
+   "source": "/arches/",
    "destination": "/dance-floors/",
    "permanent": true
   },
@@ -17,7 +27,17 @@
    "permanent": true
   },
   {
+   "source": "/home-3/",
+   "destination": "/",
+   "permanent": true
+  },
+  {
    "source": "/request-a-quote",
+   "destination": "https://quotes.ellerbeeeventrentals.com",
+   "permanent": true
+  },
+  {
+   "source": "/request-a-quote/",
    "destination": "https://quotes.ellerbeeeventrentals.com",
    "permanent": true
   },
@@ -27,7 +47,17 @@
    "permanent": true
   },
   {
+   "source": "/shop/",
+   "destination": "/rentals/",
+   "permanent": true
+  },
+  {
    "source": "/cart",
+   "destination": "/rentals/",
+   "permanent": true
+  },
+  {
+   "source": "/cart/",
    "destination": "/rentals/",
    "permanent": true
   },
@@ -37,7 +67,17 @@
    "permanent": true
   },
   {
+   "source": "/checkout/",
+   "destination": "/rentals/",
+   "permanent": true
+  },
+  {
    "source": "/my-account",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/my-account/",
    "destination": "/",
    "permanent": true
   },
@@ -47,7 +87,17 @@
    "permanent": true
   },
   {
+   "source": "/photo/",
+   "destination": "/gallery/",
+   "permanent": true
+  },
+  {
    "source": "/placeholder",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/placeholder/",
    "destination": "/",
    "permanent": true
   },
@@ -57,7 +107,17 @@
    "permanent": true
   },
   {
+   "source": "/placeholder-portfolio/",
+   "destination": "/",
+   "permanent": true
+  },
+  {
    "source": "/elementor-2482",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/elementor-2482/",
    "destination": "/",
    "permanent": true
   },
@@ -67,7 +127,17 @@
    "permanent": true
   },
   {
+   "source": "/elementor-page-5787/",
+   "destination": "/",
+   "permanent": true
+  },
+  {
    "source": "/contact",
+   "destination": "/contact-ellerbee-event-rentals/",
+   "permanent": true
+  },
+  {
+   "source": "/contact/",
    "destination": "/contact-ellerbee-event-rentals/",
    "permanent": true
   },
@@ -77,7 +147,17 @@
    "permanent": true
   },
   {
+   "source": "/portfolio/",
+   "destination": "/",
+   "permanent": true
+  },
+  {
    "source": "/tent-layout-tool",
+   "destination": "/party-tent-rental-north-carolina/",
+   "permanent": true
+  },
+  {
+   "source": "/tent-layout-tool/",
    "destination": "/party-tent-rental-north-carolina/",
    "permanent": true
   },
