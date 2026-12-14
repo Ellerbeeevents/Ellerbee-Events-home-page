@@ -77,6 +77,11 @@
    "permanent": true
   },
   {
+   "source": "/tent-layout-tool",
+   "destination": "/party-tent-rental-north-carolina/",
+   "permanent": true
+  },
+  {
    "source": "/elements/:path*",
    "destination": "/",
    "permanent": true

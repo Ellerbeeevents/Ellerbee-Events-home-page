@@ -203,3 +203,7 @@ p{margin:0}
 .qform .status.err{color:#9A2F2F}
 .tool{width:100%;height:760px;border:1px solid var(--line);background:#fff}
 @media (max-width:980px){.cols2{grid-template-columns:1fr}.qform .row2{grid-template-columns:1fr}.bqrow{grid-template-columns:1fr}}
+
+.bqrow.hasimg{grid-template-columns:150px minmax(0,1fr) auto}
+.bqrow .chimg{width:150px;height:150px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+@media (max-width:980px){.bqrow.hasimg{grid-template-columns:110px minmax(0,1fr)}.bqrow.hasimg>:last-child{grid-column:1/-1}.bqrow .chimg{width:110px;height:110px}}
