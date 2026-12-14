@@ -82,6 +82,31 @@
    "permanent": true
   },
   {
+   "source": "/sitemap_index.xml",
+   "destination": "/sitemap.xml",
+   "permanent": true
+  },
+  {
+   "source": "/wp-sitemap.xml",
+   "destination": "/sitemap.xml",
+   "permanent": true
+  },
+  {
+   "source": "/page-sitemap.xml",
+   "destination": "/sitemap.xml",
+   "permanent": true
+  },
+  {
+   "source": "/post-sitemap.xml",
+   "destination": "/sitemap.xml",
+   "permanent": true
+  },
+  {
+   "source": "/sitemap-1.xml",
+   "destination": "/sitemap.xml",
+   "permanent": true
+  },
+  {
    "source": "/elements/:path*",
    "destination": "/",
    "permanent": true
