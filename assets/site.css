@@ -216,3 +216,7 @@ p{margin:0}
   .brand img{height:74px}
 }
 @media (max-width:520px){.brand img{height:74px}}
+/* ---- easier-to-read product group headings and text ---- */
+.bqwrap>h2{font-family:var(--body);font-weight:600;letter-spacing:0;color:var(--ink);font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.2}
+.bqwrap .hint{color:#3a3a2d;font-size:1.05rem}
+.bqgrid{font-family:var(--body);font-weight:500;color:var(--ink)}
