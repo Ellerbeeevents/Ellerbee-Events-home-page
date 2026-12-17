@@ -220,6 +220,156 @@
    "source": "/author/:path*",
    "destination": "/",
    "permanent": true
+  },
+  {
+   "source": "/20x20-marquee-tent",
+   "destination": "/party-tent-rental-north-carolina/",
+   "permanent": true
+  },
+  {
+   "source": "/20x20-marquee-tent/",
+   "destination": "/party-tent-rental-north-carolina/",
+   "permanent": true
+  },
+  {
+   "source": "/custom-lighting",
+   "destination": "/raleigh-event-lighting/",
+   "permanent": true
+  },
+  {
+   "source": "/custom-lighting/",
+   "destination": "/raleigh-event-lighting/",
+   "permanent": true
+  },
+  {
+   "source": "/linens",
+   "destination": "/linens-main/",
+   "permanent": true
+  },
+  {
+   "source": "/linens/",
+   "destination": "/linens-main/",
+   "permanent": true
+  },
+  {
+   "source": "/table-linen",
+   "destination": "/linens-main/",
+   "permanent": true
+  },
+  {
+   "source": "/table-linen/",
+   "destination": "/linens-main/",
+   "permanent": true
+  },
+  {
+   "source": "/pipe-and-drape",
+   "destination": "/pipe-and-drape-rentals-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/pipe-and-drape/",
+   "destination": "/pipe-and-drape-rentals-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/pipe-and-drape2",
+   "destination": "/pipe-and-drape-rentals-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/pipe-and-drape2/",
+   "destination": "/pipe-and-drape-rentals-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/window-draping",
+   "destination": "/pipe-and-drape-rentals-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/window-draping/",
+   "destination": "/pipe-and-drape-rentals-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/white-resin-chair",
+   "destination": "/chair-rentals-raleigh-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/white-resin-chair/",
+   "destination": "/chair-rentals-raleigh-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/white-resin-chair-2",
+   "destination": "/chair-rentals-raleigh-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/white-resin-chair-2/",
+   "destination": "/chair-rentals-raleigh-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/white-plastic-chair",
+   "destination": "/chair-rentals-raleigh-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/white-plastic-chair/",
+   "destination": "/chair-rentals-raleigh-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/white-plastic",
+   "destination": "/chair-rentals-raleigh-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/white-plastic/",
+   "destination": "/chair-rentals-raleigh-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/dusty-blue-napkin",
+   "destination": "/tablecloths-napkins-raleigh-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/dusty-blue-napkin/",
+   "destination": "/tablecloths-napkins-raleigh-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/sophisticated-ivory-scuba-tablecloth",
+   "destination": "/tablecloths-napkins-raleigh-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/sophisticated-ivory-scuba-tablecloth/",
+   "destination": "/tablecloths-napkins-raleigh-nc/",
+   "permanent": true
+  },
+  {
+   "source": "/product-category",
+   "destination": "/rentals/",
+   "permanent": true
+  },
+  {
+   "source": "/product-category/",
+   "destination": "/rentals/",
+   "permanent": true
+  },
+  {
+   "source": "/product-category-2",
+   "destination": "/rentals/",
+   "permanent": true
+  },
+  {
+   "source": "/product-category-2/",
+   "destination": "/rentals/",
+   "permanent": true
   }
  ]
 }
