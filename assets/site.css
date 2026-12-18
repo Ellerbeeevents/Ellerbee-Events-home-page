@@ -236,3 +236,18 @@ p{margin:0}
 .df-cta{text-align:center}
 .df-cta p{max-width:36em;margin:0 auto;color:#3a3a2d;font-size:1.08rem}
 @media (max-width:820px){.df-hero-grid{grid-template-columns:1fr}.df-photo{order:-1;width:min(100%,300px)}}
+
+/* ---- Pipe & drape quote form ---- */
+.qhead{max-width:42em;margin:0 0 26px}
+.qhead h2{font-size:clamp(1.8rem,3vw,2.4rem);margin:0 0 10px}
+.qhead p{margin:0;color:#3a3a2d;font-size:1.08rem}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:10px;padding:clamp(22px,4vw,44px);box-shadow:0 14px 34px rgba(62,61,46,.08);max-width:860px}
+.qcard .qform{max-width:none}
+.qgrp{font-family:var(--display);font-weight:400;font-size:1.55rem;color:var(--olive-deep);margin:14px 0 -2px;padding-top:18px;border-top:1px solid var(--line)}
+.qgrp:first-of-type{margin-top:0;padding-top:0;border-top:0}
+.qcard .qform input:focus,.qcard .qform select:focus,.qcard .qform textarea:focus{outline:none;border-color:var(--olive);box-shadow:0 0 0 3px rgba(104,102,78,.2)}
+.qcard .qform fieldset{background:var(--paper)}
+.qcard .qform button.btn{justify-self:start;min-width:220px;cursor:pointer}
+.qnote{margin:0;color:#4a4939;font-size:.98rem}
+.qnote a{color:var(--olive-deep);text-underline-offset:4px}
+@media (max-width:560px){.qcard .qform button.btn{width:100%}}
