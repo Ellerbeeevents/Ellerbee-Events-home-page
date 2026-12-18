@@ -22,7 +22,10 @@
   function apply(){
     var t = chosen(), late = false;
     if(t !== null){ var days = Math.round((t - today())/86400000); late = days >= 0 && days < DAYS; }
-    document.querySelectorAll('.booqable-product button.bq-button, .booqable-product-button button.bq-button, .booqable-product-detail button.bq-button').forEach(function(b){
+    var targets = Array.prototype.slice.call(document.querySelectorAll('.booqable-product button.bq-button, .booqable-product-button button.bq-button, .booqable-product-detail button.bq-button'));
+    // the pop-up that opens when a product is clicked is built outside those boxes, so also catch any "Add to cart" button anywhere
+    document.querySelectorAll('button').forEach(function(b){ if(targets.indexOf(b) < 0 && /^\s*add to cart\s*$/i.test(b.textContent||'')) targets.push(b); });
+    targets.forEach(function(b){
       if(late){ b.setAttribute('data-linen-off','1'); b.disabled = true; b.style.opacity = '.45'; b.style.pointerEvents = 'none'; }
       else if(b.hasAttribute('data-linen-off')){ b.removeAttribute('data-linen-off'); b.disabled = false; b.style.opacity = ''; b.style.pointerEvents = ''; }
     });
