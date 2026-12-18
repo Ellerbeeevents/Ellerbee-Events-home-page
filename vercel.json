@@ -2,6 +2,16 @@
  "trailingSlash": true,
  "redirects": [
   {
+   "source": "/tablecloths-napkins-raleigh-nc",
+   "destination": "/linens-colors/",
+   "permanent": true
+  },
+  {
+   "source": "/tablecloths-napkins-raleigh-nc/",
+   "destination": "/linens-colors/",
+   "permanent": true
+  },
+  {
    "source": "/elements",
    "destination": "/gallery/",
    "permanent": true
@@ -333,22 +343,22 @@
   },
   {
    "source": "/dusty-blue-napkin",
-   "destination": "/tablecloths-napkins-raleigh-nc/",
+   "destination": "/linens-colors/",
    "permanent": true
   },
   {
    "source": "/dusty-blue-napkin/",
-   "destination": "/tablecloths-napkins-raleigh-nc/",
+   "destination": "/linens-colors/",
    "permanent": true
   },
   {
    "source": "/sophisticated-ivory-scuba-tablecloth",
-   "destination": "/tablecloths-napkins-raleigh-nc/",
+   "destination": "/linens-colors/",
    "permanent": true
   },
   {
    "source": "/sophisticated-ivory-scuba-tablecloth/",
-   "destination": "/tablecloths-napkins-raleigh-nc/",
+   "destination": "/linens-colors/",
    "permanent": true
   },
   {
