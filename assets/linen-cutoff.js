@@ -6,13 +6,15 @@
   var MSG = 'Linens, tablecloths and napkins must be ordered at least 4 days before your event. For a closer date, please call or text <a href="tel:+19196926125">919-692-6125</a>.';
   function today(){ var p = new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York'}).format(new Date()); return Date.parse(p+'T00:00:00Z'); }
   function chosen(){
+    // Booqable's date picker is a button whose text reads like "12-19-2026 12:00 PM  12-20-2026 12:00 PM" (month-day-year)
+    var w = document.querySelector('.bq-date-picker-button-wrapper');
+    var txt = w ? (w.innerText || w.textContent || '') : '';
+    var m = txt.match(/(\d{1,2})[-\/](\d{1,2})[-\/](\d{4})/);
+    if(m) return Date.UTC(+m[3], +m[1]-1, +m[2]);
     var out = [];
-    document.querySelectorAll('.booqable-datepicker input, input[name*="date" i], input[name*="starts" i]').forEach(function(i){
-      var v = (i.value||'').trim(); if(!v) return;
-      var m = v.match(/(\d{4})-(\d{2})-(\d{2})/);
-      var t = m ? Date.UTC(+m[1],+m[2]-1,+m[3]) : NaN;
-      if(isNaN(t)){ var d = new Date(v); if(!isNaN(d) && /\d{4}/.test(v)) t = Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()); }
-      if(!isNaN(t)) out.push(t);
+    document.querySelectorAll('.booqable-datepicker input').forEach(function(i){
+      var v = (i.value||'').trim(), iso = v.match(/(\d{4})-(\d{2})-(\d{2})/);
+      if(iso) out.push(Date.UTC(+iso[1], +iso[2]-1, +iso[3]));
     });
     return out.length ? Math.min.apply(null,out) : null;
   }
@@ -20,10 +22,9 @@
   function apply(){
     var t = chosen(), late = false;
     if(t !== null){ var days = Math.round((t - today())/86400000); late = days >= 0 && days < DAYS; }
-    document.querySelectorAll('.booqable-product button, .booqable-product-button button, .booqable-product-detail button').forEach(function(b){
-      if(!/cart|book|add/i.test(b.textContent||'') && !b.hasAttribute('data-linen-off')) return;
-      if(late){ b.setAttribute('data-linen-off','1'); b.disabled = true; b.style.opacity = '.45'; }
-      else if(b.hasAttribute('data-linen-off')){ b.removeAttribute('data-linen-off'); b.disabled = false; b.style.opacity = ''; }
+    document.querySelectorAll('.booqable-product button.bq-button, .booqable-product-button button.bq-button, .booqable-product-detail button.bq-button').forEach(function(b){
+      if(late){ b.setAttribute('data-linen-off','1'); b.disabled = true; b.style.opacity = '.45'; b.style.pointerEvents = 'none'; }
+      else if(b.hasAttribute('data-linen-off')){ b.removeAttribute('data-linen-off'); b.disabled = false; b.style.opacity = ''; b.style.pointerEvents = ''; }
     });
     if(late && !note){
       note = document.createElement('p'); note.className = 'note'; note.setAttribute('role','alert'); note.innerHTML = MSG;
