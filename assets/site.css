@@ -251,3 +251,13 @@ p{margin:0}
 .qnote{margin:0;color:#4a4939;font-size:.98rem}
 .qnote a{color:var(--olive-deep);text-underline-offset:4px}
 @media (max-width:560px){.qcard .qform button.btn{width:100%}}
+
+.qphotos{display:grid;gap:8px}
+.qphotos label{font-weight:600;font-size:.95rem;color:var(--olive-deep)}
+.qopt{font-weight:400;color:#6b6a55}
+.qphotos input[type=file]{font:400 .95rem var(--body);padding:12px;border:1px dashed #B9B49F;border-radius:6px;background:var(--paper);width:100%}
+.qthumbs{display:flex;flex-wrap:wrap;gap:10px}
+.qthumb{position:relative;width:84px;height:84px;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.qthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.qthumb button{position:absolute;top:3px;right:3px;width:24px;height:24px;border:0;border-radius:50%;background:rgba(43,42,34,.8);color:#fff;font-size:16px;line-height:1;cursor:pointer}
+.qform .qphotos label{display:block}
