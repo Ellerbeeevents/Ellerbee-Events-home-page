@@ -281,3 +281,6 @@ p{margin:0}
 .tg-note a{color:var(--olive-deep);text-underline-offset:4px}
 .tg-photo{aspect-ratio:3/2;width:100%;max-width:100%;margin-inline:auto;border-radius:6px;box-shadow:0 18px 40px rgba(62,61,46,.16);position:sticky;top:24px}
 @media (max-width:860px){.tg{grid-template-columns:1fr}.tg-photo{order:-1;max-width:100%;aspect-ratio:3/2;position:static}.tent-banner{aspect-ratio:16/9}}
+/* Tent names on the tent page: darker and bolder so they are easy to read */
+.tents-page .bq-product-name{font-size:15px;font-weight:700;color:#1F1E17;line-height:1.25}
+.tents-page .bq-price-details,.tents-page .bq-price-details *{color:#2B2A22}
